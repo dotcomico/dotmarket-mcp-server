@@ -1,5 +1,11 @@
 # 🛒 Dotmarket MCP Server
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-dotmarket--web-2ea44f?logo=render&logoColor=white)](https://dotmarket-web-qac8.onrender.com)
+
+**Live demo:** https://dotmarket-web-qac8.onrender.com
+
+Free hosting – first load may take ~1 minute while the server wakes up.
+
 Lets AI models use **[Dotmarket](https://github.com/dotcomico/dotmarket)** store data. It exposes the backend API as a set of tools that any [MCP](https://modelcontextprotocol.io) client can call.
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
