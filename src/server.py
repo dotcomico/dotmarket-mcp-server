@@ -50,6 +50,8 @@ async def get_products(
 
     Args:
         search: Case-insensitive substring match on product name.
+            Use a short, singular English word translated from the user's
+            language (e.g. 'apple', not 'תפוחים' or 'apples').
         category_id: Filter to a single category by its numeric id.
         min_price: Only products priced at or above this value.
         max_price: Only products priced at or below this value.
@@ -143,12 +145,14 @@ async def get_products_by_category(
     expensive" questions.
 
     Args:
-        slug: The category's slug (from get_category_tree).
+        slug: The category's real slug from get_category_tree; never guess it.
         page: 1-indexed page number for pagination.
         limit: Results per page (backend clamps to 100 max).
         min_price: Only products priced at or above this value.
         max_price: Only products priced at or below this value.
         search: Case-insensitive substring match on product name/description.
+            Use a short, singular English word translated from the user's
+            language (e.g. 'apple', not 'תפוחים' or 'apples').
 
     Returns:
         {"products": [{id, name, price, stock, ...}, ...],
